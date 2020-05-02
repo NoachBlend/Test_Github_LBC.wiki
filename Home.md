@@ -2,6 +2,6 @@
 ## Doel van het project
 ## Todolijst
 * commit testen
-** toveren
+1.  toveren
 * branch testen
 * add testen
